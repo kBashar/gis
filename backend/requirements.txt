@@ -4,3 +4,5 @@ psycopg[binary]
 sqlalchemy
 geoalchemy2
 shapely
+pyproj
+pydantic-settings

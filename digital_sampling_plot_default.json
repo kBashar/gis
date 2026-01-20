@@ -1,0 +1,1059 @@
+{
+    "metadata": {
+        "total": {
+            "metadata": {
+                "object_area": 0.07,
+                "area": 11625.88,
+                "plot_polygon": [
+                    [
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0
+                    ]
+                ],
+                "count": 41
+            },
+            "detections": {
+                "Tall": {
+                    "count": 40,
+                    "hectare_equivalent": 1793.72,
+                    "mean_confidence": 0.74,
+                    "mean_object_area": 0.02,
+                    "sum_object_area": 1.23,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0
+                },
+                "Gran": {
+                    "count": 1,
+                    "hectare_equivalent": 44.84,
+                    "mean_confidence": 0.05,
+                    "mean_object_area": 0.0,
+                    "sum_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0
+                }
+            }
+        }
+    },
+    "plot_data": {
+        "0": {
+            "detections": {
+                "Tall": {
+                    "count": 2.0,
+                    "hectare_equivalent": 1724.14,
+                    "mean_confidence": 0.85,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.02
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "0",
+            "metadata": {
+                "area": 11.6,
+                "count": 2.0,
+                "plot_polygon": [
+                    [
+                        1853757.397041919,
+                        8910754.052121779
+                    ],
+                    [
+                        1853765.9500398303,
+                        8910755.686081817
+                    ],
+                    [
+                        1853764.8046624844,
+                        8910761.699171647
+                    ],
+                    [
+                        1853756.2516577074,
+                        8910760.065208899
+                    ],
+                    [
+                        1853757.397041919,
+                        8910754.052121779
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105725_0040_V_point111.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "1": {
+            "detections": {
+                "Tall": {
+                    "count": 1.0,
+                    "hectare_equivalent": 699.3,
+                    "mean_confidence": 0.82,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.01
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "1",
+            "metadata": {
+                "area": 14.3,
+                "count": 1.0,
+                "plot_polygon": [
+                    [
+                        1853563.0908165474,
+                        8910517.538697785
+                    ],
+                    [
+                        1853553.7446400335,
+                        8910519.941903343
+                    ],
+                    [
+                        1853552.0600370816,
+                        8910513.371182222
+                    ],
+                    [
+                        1853561.4062056504,
+                        8910510.967981033
+                    ],
+                    [
+                        1853563.0908165474,
+                        8910517.538697785
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910110001_0052_V_point135.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "2": {
+            "detections": {
+                "Tall": {
+                    "count": 2.0,
+                    "hectare_equivalent": 1526.72,
+                    "mean_confidence": 0.89,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.01
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "2",
+            "metadata": {
+                "area": 13.1,
+                "count": 2.0,
+                "plot_polygon": [
+                    [
+                        1854046.9841763403,
+                        8910747.979854861
+                    ],
+                    [
+                        1854046.774694654,
+                        8910738.73511075
+                    ],
+                    [
+                        1854053.2551079532,
+                        8910738.58783435
+                    ],
+                    [
+                        1854053.4645979346,
+                        8910747.832578091
+                    ],
+                    [
+                        1854046.9841763403,
+                        8910747.979854861
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910104317_0008_V_point16.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "3": {
+            "detections": {
+                "Tall": {
+                    "count": 3.0,
+                    "hectare_equivalent": 2459.02,
+                    "mean_confidence": 0.87,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.03
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "3",
+            "metadata": {
+                "area": 12.2,
+                "count": 3.0,
+                "plot_polygon": [
+                    [
+                        1853854.6077759676,
+                        8910697.01130291
+                    ],
+                    [
+                        1853845.7547674065,
+                        8910695.906987188
+                    ],
+                    [
+                        1853846.5288781123,
+                        8910689.68298555
+                    ],
+                    [
+                        1853855.3818791609,
+                        8910690.787299365
+                    ],
+                    [
+                        1853854.6077759676,
+                        8910697.01130291
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105457_0028_V_point87.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "4": {
+            "detections": {
+                "Tall": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "4",
+            "metadata": {
+                "area": 12.5,
+                "count": 0.0,
+                "plot_polygon": [
+                    [
+                        1854100.6829250788,
+                        8910809.151197195
+                    ],
+                    [
+                        1854095.3939380196,
+                        8910801.83404388
+                    ],
+                    [
+                        1854100.523141566,
+                        8910798.115685781
+                    ],
+                    [
+                        1854105.8121310994,
+                        8910805.432831576
+                    ],
+                    [
+                        1854100.6829250788,
+                        8910809.151197195
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910104158_0001_V_point3.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "5": {
+            "detections": {
+                "Tall": {
+                    "count": 5.0,
+                    "hectare_equivalent": 4385.96,
+                    "mean_confidence": 0.69,
+                    "mean_object_area": 0.08,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.42
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "5",
+            "metadata": {
+                "area": 11.4,
+                "count": 5.0,
+                "plot_polygon": [
+                    [
+                        1853757.3490874516,
+                        8910664.723063271
+                    ],
+                    [
+                        1853765.953511268,
+                        8910665.340738948
+                    ],
+                    [
+                        1853765.5205337459,
+                        8910671.389982652
+                    ],
+                    [
+                        1853756.9161027565,
+                        8910670.77230594
+                    ],
+                    [
+                        1853757.3490874516,
+                        8910664.723063271
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105647_0037_V_point105.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "6": {
+            "detections": {
+                "Tall": {
+                    "count": 2.0,
+                    "hectare_equivalent": 1626.02,
+                    "mean_confidence": 0.9,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.02
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "6",
+            "metadata": {
+                "area": 12.3,
+                "count": 2.0,
+                "plot_polygon": [
+                    [
+                        1853691.9600652917,
+                        8910644.711967079
+                    ],
+                    [
+                        1853691.476121124,
+                        8910635.76303677
+                    ],
+                    [
+                        1853697.7491735215,
+                        8910635.422803117
+                    ],
+                    [
+                        1853698.2331254429,
+                        8910644.371732576
+                    ],
+                    [
+                        1853691.9600652917,
+                        8910644.711967079
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105849_0047_V_point124.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "7": {
+            "detections": {
+                "Tall": {
+                    "count": 2.0,
+                    "hectare_equivalent": 1470.59,
+                    "mean_confidence": 0.7,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.02
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "7",
+            "metadata": {
+                "area": 13.6,
+                "count": 2.0,
+                "plot_polygon": [
+                    [
+                        1853838.4619736308,
+                        8910626.149290295
+                    ],
+                    [
+                        1853829.2657349508,
+                        8910628.258595392
+                    ],
+                    [
+                        1853827.7871511555,
+                        8910621.793286867
+                    ],
+                    [
+                        1853836.983382031,
+                        8910619.68398554
+                    ],
+                    [
+                        1853838.4619736308,
+                        8910626.149290295
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105533_0031_V_point93.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "8": {
+            "detections": {
+                "Tall": {
+                    "count": 3.0,
+                    "hectare_equivalent": 2564.1,
+                    "mean_confidence": 0.87,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.02
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "8",
+            "metadata": {
+                "area": 11.7,
+                "count": 3.0,
+                "plot_polygon": [
+                    [
+                        1853593.4135176393,
+                        8910627.49590567
+                    ],
+                    [
+                        1853591.9718850174,
+                        8910636.123400023
+                    ],
+                    [
+                        1853585.9241472469,
+                        8910635.109873185
+                    ],
+                    [
+                        1853587.3657868945,
+                        8910626.48238125
+                    ],
+                    [
+                        1853593.4135176393,
+                        8910627.49590567
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105922_0049_V_point129.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "9": {
+            "detections": {
+                "Tall": {
+                    "count": 3.0,
+                    "hectare_equivalent": 2222.22,
+                    "mean_confidence": 0.69,
+                    "mean_object_area": 0.02,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.07
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "9",
+            "metadata": {
+                "area": 13.5,
+                "count": 3.0,
+                "plot_polygon": [
+                    [
+                        1853402.085421503,
+                        8910672.50169319
+                    ],
+                    [
+                        1853410.2289958526,
+                        8910677.134659203
+                    ],
+                    [
+                        1853406.9813605687,
+                        8910682.859910168
+                    ],
+                    [
+                        1853398.8377818458,
+                        8910678.22693681
+                    ],
+                    [
+                        1853402.085421503,
+                        8910672.50169319
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910110117_0058_V_point147.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "10": {
+            "detections": {
+                "Tall": {
+                    "count": 2.0,
+                    "hectare_equivalent": 1724.14,
+                    "mean_confidence": 0.9,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.01
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "10",
+            "metadata": {
+                "area": 11.6,
+                "count": 2.0,
+                "plot_polygon": [
+                    [
+                        1853547.9378465218,
+                        8910705.719820622
+                    ],
+                    [
+                        1853550.5047239338,
+                        8910697.41544877
+                    ],
+                    [
+                        1853556.325953947,
+                        8910699.220058024
+                    ],
+                    [
+                        1853553.7590825888,
+                        8910707.524434028
+                    ],
+                    [
+                        1853547.9378465218,
+                        8910705.719820622
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910110234_0064_V_point159.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "11": {
+            "detections": {
+                "Tall": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "11",
+            "metadata": {
+                "area": 15.5,
+                "count": 0.0,
+                "plot_polygon": [
+                    [
+                        1854051.7101093829,
+                        8910675.562302256
+                    ],
+                    [
+                        1854051.2008248118,
+                        8910665.494057398
+                    ],
+                    [
+                        1854058.2584977567,
+                        8910665.136007816
+                    ],
+                    [
+                        1854058.767792146,
+                        8910675.204251679
+                    ],
+                    [
+                        1854051.7101093829,
+                        8910675.562302256
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910104813_0005_V_point28.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "12": {
+            "detections": {
+                "Tall": {
+                    "count": 3.0,
+                    "hectare_equivalent": 2343.75,
+                    "mean_confidence": 0.88,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.02
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "12",
+            "metadata": {
+                "area": 12.8,
+                "count": 3.0,
+                "plot_polygon": [
+                    [
+                        1853536.7479452174,
+                        8910780.94760623
+                    ],
+                    [
+                        1853539.4652171473,
+                        8910789.684523707
+                    ],
+                    [
+                        1853533.3407728418,
+                        8910791.594870182
+                    ],
+                    [
+                        1853530.623507603,
+                        8910782.857948085
+                    ],
+                    [
+                        1853536.7479452174,
+                        8910780.94760623
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910110347_0070_V_point171.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "13": {
+            "detections": {
+                "Tall": {
+                    "count": 3.0,
+                    "hectare_equivalent": 2542.37,
+                    "mean_confidence": 0.92,
+                    "mean_object_area": 0.17,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.5
+                },
+                "Gran": {
+                    "count": 1.0,
+                    "hectare_equivalent": 847.46,
+                    "mean_confidence": 0.9,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.01
+                }
+            },
+            "id": "13",
+            "metadata": {
+                "area": 11.8,
+                "count": 4.0,
+                "plot_polygon": [
+                    [
+                        1853928.1878274314,
+                        8910792.755177349
+                    ],
+                    [
+                        1853936.9353284652,
+                        8910792.265400194
+                    ],
+                    [
+                        1853937.2786584224,
+                        8910798.415231524
+                    ],
+                    [
+                        1853928.53114996,
+                        8910798.905009508
+                    ],
+                    [
+                        1853928.1878274314,
+                        8910792.755177349
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105231_0018_V_point65.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "14": {
+            "detections": {
+                "Tall": {
+                    "count": 3.0,
+                    "hectare_equivalent": 2752.29,
+                    "mean_confidence": 0.89,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.03
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "14",
+            "metadata": {
+                "area": 10.9,
+                "count": 3.0,
+                "plot_polygon": [
+                    [
+                        1853687.023095608,
+                        8910795.745855436
+                    ],
+                    [
+                        1853687.3028994715,
+                        8910787.299028546
+                    ],
+                    [
+                        1853693.2239866692,
+                        8910787.495738745
+                    ],
+                    [
+                        1853692.9441897252,
+                        8910795.942566095
+                    ],
+                    [
+                        1853687.023095608,
+                        8910795.745855436
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105808_0044_V_point118.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "15": {
+            "detections": {
+                "Tall": {
+                    "count": 2.0,
+                    "hectare_equivalent": 1242.24,
+                    "mean_confidence": 0.85,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.03
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "15",
+            "metadata": {
+                "area": 16.1,
+                "count": 2.0,
+                "plot_polygon": [
+                    [
+                        1853453.7869404675,
+                        8910574.984152168
+                    ],
+                    [
+                        1853458.7739483658,
+                        8910583.957148459
+                    ],
+                    [
+                        1853452.4840163277,
+                        8910587.463209275
+                    ],
+                    [
+                        1853447.4970138248,
+                        8910578.490204282
+                    ],
+                    [
+                        1853453.7869404675,
+                        8910574.984152168
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910110039_0055_V_point141.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "16": {
+            "detections": {
+                "Tall": {
+                    "count": 3.0,
+                    "hectare_equivalent": 3896.1,
+                    "mean_confidence": 0.85,
+                    "mean_object_area": 0.01,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.02
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "16",
+            "metadata": {
+                "area": 7.7,
+                "count": 3.0,
+                "plot_polygon": [
+                    [
+                        1853951.12378894,
+                        8910712.596034143
+                    ],
+                    [
+                        1853951.494902095,
+                        8910705.50445079
+                    ],
+                    [
+                        1853956.4659861394,
+                        8910705.765355628
+                    ],
+                    [
+                        1853956.094877854,
+                        8910712.856939498
+                    ],
+                    [
+                        1853951.12378894,
+                        8910712.596034143
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105149_0014_V_point58.JPG",
+                "mean_height": 0.0
+            }
+        },
+        "17": {
+            "detections": {
+                "Tall": {
+                    "count": 1.0,
+                    "hectare_equivalent": 961.54,
+                    "mean_confidence": 0.69,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                },
+                "Gran": {
+                    "count": 0.0,
+                    "hectare_equivalent": 0.0,
+                    "mean_confidence": 0.0,
+                    "mean_object_area": 0.0,
+                    "mean_height": 0.0,
+                    "height_std": 0.0,
+                    "min_height": 0.0,
+                    "max_height": 0.0,
+                    "sum_object_area": 0.0
+                }
+            },
+            "id": "17",
+            "metadata": {
+                "area": 10.4,
+                "count": 1.0,
+                "plot_polygon": [
+                    [
+                        1853896.349159067,
+                        8910907.52785446
+                    ],
+                    [
+                        1853904.5732988773,
+                        8910907.081798965
+                    ],
+                    [
+                        1853904.8859801895,
+                        8910912.863686744
+                    ],
+                    [
+                        1853896.661833813,
+                        8910913.309742954
+                    ],
+                    [
+                        1853896.349159067,
+                        8910907.52785446
+                    ]
+                ],
+                "object_area": -1,
+                "filename": "DJI_20250910105311_0021_V_point71.JPG",
+                "mean_height": 0.0
+            }
+        }
+    }
+}

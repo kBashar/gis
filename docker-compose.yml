@@ -17,11 +17,34 @@ services:
     depends_on:
       - db
     ports:
-      - "8000:8000"
+      - "9000:8000"
+    env_file:
+      - ./backend/.env
     environment:
-      DATABASE_URL: postgresql://gisuser:gispass@db:5432/gisdb
+      POSTGRES_HOST: ${POSTGRES_USER:-db}
+      POSTGRES_USER: ${POSTGRES_USER:-gisuser}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-gispass}
+      POSTGRES_DB: ${POSTGRES_DB:-gisdb}
+      POSTGRES_PORT: 5432
     volumes:
       - ./backend:/app
+      - ./digital_sampling_plot_default.json:/app/digital_sampling_plot_default.json
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: pgadmin
+    depends_on:
+      - db
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL:-admin@admin.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD:-admin}
+      PGADMIN_CONFIG_SERVER_MODE: 'False'
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    restart: unless-stopped
 
 volumes:
   postgis_data:
+  pgadmin_data:
