@@ -25,7 +25,7 @@ class GeoJSONPolygon(BaseModel):
 class PolygonQueryRequest(BaseModel):
     """Polygon query with GeoJSON geometry and optional SRID."""
     geometry: GeoJSONPolygon
-    srid: int = 4326  # Default to EPSG:4326 (WGS84) per GeoJSON standard
+    srid: int = 3857  # Default to EPSG:3857 (Web Mercator)
 
 async def initialize_database():
     await create_models()
@@ -192,7 +192,7 @@ async def query_plots_within(request: PolygonQueryRequest, db = Depends(get_db))
 
     Examples:
 
-    EPSG:3857 (Web Mercator):
+    EPSG:3857 (Web Mercator, default):
     {
         "geometry": {
             "type": "Polygon",
@@ -204,11 +204,10 @@ async def query_plots_within(request: PolygonQueryRequest, db = Depends(get_db))
                 [1853637.360, 8910631.213],
                 [1853669.178, 8910687.251]
             ]]
-        },
-        "srid": 3857
+        }
     }
 
-    EPSG:4326 (WGS84, default):
+    EPSG:4326 (WGS84):
     {
         "geometry": {
             "type": "Polygon",
@@ -219,7 +218,8 @@ async def query_plots_within(request: PolygonQueryRequest, db = Depends(get_db))
                 [16.65, 62.23],
                 [16.65, 62.21]
             ]]
-        }
+        },
+        "srid": 4326
     }
 
     Returns:
@@ -273,7 +273,7 @@ async def query_plots_intersecting(request: PolygonQueryRequest, db = Depends(ge
 
     Examples:
 
-    EPSG:3857 (Web Mercator):
+    EPSG:3857 (Web Mercator, default):
     {
         "geometry": {
             "type": "Polygon",
@@ -285,11 +285,10 @@ async def query_plots_intersecting(request: PolygonQueryRequest, db = Depends(ge
                 [1853637.360, 8910631.213],
                 [1853669.178, 8910687.251]
             ]]
-        },
-        "srid": 3857
+        }
     }
 
-    EPSG:4326 (WGS84, default):
+    EPSG:4326 (WGS84):
     {
         "geometry": {
             "type": "Polygon",
@@ -300,7 +299,8 @@ async def query_plots_intersecting(request: PolygonQueryRequest, db = Depends(ge
                 [16.65, 62.23],
                 [16.65, 62.21]
             ]]
-        }
+        },
+        "srid": 4326
     }
 
     Returns:

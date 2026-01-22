@@ -1,33 +1,11 @@
 import json
-from typing import Dict, Tuple
-from pyproj import Transformer
+from typing import Dict
 from shapely.geometry import Polygon
 from geoalchemy2.shape import from_shape
 from sqlalchemy import delete
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models import Plot, PlotDetection
-
-
-# Coordinate transformer: EPSG:3857 (Web Mercator) -> EPSG:4326 (WGS84)
-transformer = Transformer.from_crs("EPSG:3857", "EPSG:4326", always_xy=True)
-
-
-def transform_coordinates(coords_3857: list) -> list:
-    """
-    Transform coordinates from EPSG:3857 to EPSG:4326.
-
-    Args:
-        coords_3857: List of [x, y] coordinates in EPSG:3857
-
-    Returns:
-        List of [lon, lat] coordinates in EPSG:4326
-    """
-    transformed = []
-    for x, y in coords_3857:
-        lon, lat = transformer.transform(x, y)
-        transformed.append([lon, lat])
-    return transformed
 
 
 async def load_plot_data_from_file(
@@ -72,17 +50,15 @@ async def load_plot_data_from_file(
         metadata = plot_info.get("metadata", {})
         detections = plot_info.get("detections", {})
 
-        # Transform polygon coordinates from EPSG:3857 to EPSG:4326
-        coords_3857 = metadata.get("plot_polygon", [])
-        if not coords_3857:
+        # Get polygon coordinates (already in EPSG:3857)
+        coords = metadata.get("plot_polygon", [])
+        if not coords:
             print(f"Warning: Plot {plot_id} has no polygon coordinates, skipping")
             continue
 
-        coords_4326 = transform_coordinates(coords_3857)
-
         # Create Shapely polygon and convert to PostGIS geometry
-        polygon = Polygon(coords_4326)
-        geom = from_shape(polygon, srid=4326)
+        polygon = Polygon(coords)
+        geom = from_shape(polygon, srid=3857)
 
         # Create Plot object
         plot = Plot(

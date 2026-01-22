@@ -22,7 +22,7 @@ class Plot(Base):
     object_area = Column(Float)
     filename = Column(String)
     mean_height = Column(Float)
-    geom = Column(Geometry("POLYGON", srid=4326))  # EPSG:4326 WGS84
+    geom = Column(Geometry("POLYGON", srid=3857))  # EPSG:3857 Web Mercator
     created_at = Column(DateTime, server_default=func.now())
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
 

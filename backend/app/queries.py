@@ -66,20 +66,20 @@ async def get_plot_with_detections(db: AsyncSession, plot_id: str):
 
 async def get_plots_in_bbox(
     db: AsyncSession,
-    min_lon: float,
-    min_lat: float,
-    max_lon: float,
-    max_lat: float
+    min_x: float,
+    min_y: float,
+    max_x: float,
+    max_y: float
 ):
     """
     Get plots within a bounding box using spatial query.
 
     Args:
         db: Async database session
-        min_lon: Minimum longitude (west)
-        min_lat: Minimum latitude (south)
-        max_lon: Maximum longitude (east)
-        max_lat: Maximum latitude (north)
+        min_x: Minimum x coordinate (west)
+        min_y: Minimum y coordinate (south)
+        max_x: Maximum x coordinate (east)
+        max_y: Maximum y coordinate (north)
 
     Returns:
         List of Plot objects within the bounding box
@@ -91,14 +91,14 @@ async def get_plots_in_bbox(
         FROM plots
         WHERE ST_Intersects(
           geom,
-          ST_MakeEnvelope(:min_lon, :min_lat, :max_lon, :max_lat, 4326)
+          ST_MakeEnvelope(:min_x, :min_y, :max_x, :max_y, 3857)
         );
         """),
         {
-            "min_lon": min_lon,
-            "min_lat": min_lat,
-            "max_lon": max_lon,
-            "max_lat": max_lat
+            "min_x": min_x,
+            "min_y": min_y,
+            "max_x": max_x,
+            "max_y": max_y
         }
     )
     return result.fetchall()
@@ -139,22 +139,22 @@ async def get_detection_stats_by_category(db: AsyncSession, category: str):
     }
 
 
-async def get_plots_within_polygon(db: AsyncSession, polygon_coords: list, srid: int = 4326):
+async def get_plots_within_polygon(db: AsyncSession, polygon_coords: list, srid: int = 3857):
     """
     Get plots that are completely within a polygon (strict containment).
     Uses ST_Within - plot geometry must be entirely inside the query polygon.
 
     Args:
         db: Async database session
-        polygon_coords: List of [lon, lat] coordinate pairs forming the polygon
-                       Example: [[lon1, lat1], [lon2, lat2], [lon3, lat3], [lon1, lat1]]
-        srid: Spatial reference system ID (default: 4326 for WGS84)
+        polygon_coords: List of [x, y] coordinate pairs forming the polygon
+                       Example: [[x1, y1], [x2, y2], [x3, y3], [x1, y1]]
+        srid: Spatial reference system ID (default: 3857 for Web Mercator)
 
     Returns:
         List of dictionaries with plot_id and filename
     """
     # Convert coordinates to WKT format
-    coords_str = ", ".join([f"{lon} {lat}" for lon, lat in polygon_coords])
+    coords_str = ", ".join([f"{x} {y}" for x, y in polygon_coords])
     wkt_polygon = f"POLYGON(({coords_str}))"
 
     result = await db.execute(
@@ -170,22 +170,22 @@ async def get_plots_within_polygon(db: AsyncSession, polygon_coords: list, srid:
     return [{"plot_id": row.plot_id, "filename": row.filename} for row in result.fetchall()]
 
 
-async def get_plots_intersecting_polygon(db: AsyncSession, polygon_coords: list, srid: int = 4326):
+async def get_plots_intersecting_polygon(db: AsyncSession, polygon_coords: list, srid: int = 3857):
     """
     Get plots that intersect with a polygon (includes partial overlaps).
     Uses ST_Intersects - any overlap between plot and query polygon counts.
 
     Args:
         db: Async database session
-        polygon_coords: List of [lon, lat] coordinate pairs forming the polygon
-                       Example: [[lon1, lat1], [lon2, lat2], [lon3, lat3], [lon1, lat1]]
-        srid: Spatial reference system ID (default: 4326 for WGS84)
+        polygon_coords: List of [x, y] coordinate pairs forming the polygon
+                       Example: [[x1, y1], [x2, y2], [x3, y3], [x1, y1]]
+        srid: Spatial reference system ID (default: 3857 for Web Mercator)
 
     Returns:
         List of dictionaries with plot_id and filename
     """
     # Convert coordinates to WKT format
-    coords_str = ", ".join([f"{lon} {lat}" for lon, lat in polygon_coords])
+    coords_str = ", ".join([f"{x} {y}" for x, y in polygon_coords])
     wkt_polygon = f"POLYGON(({coords_str}))"
 
     result = await db.execute(
@@ -208,7 +208,7 @@ async def get_plots_within_polygon_any_srid(
 ):
     """
     Get plots completely within a polygon, with automatic coordinate transformation.
-    Transforms input coordinates from source_srid to EPSG:4326 for querying.
+    Transforms input coordinates from source_srid to EPSG:3857 for querying.
 
     Args:
         db: Async database session
@@ -219,15 +219,15 @@ async def get_plots_within_polygon_any_srid(
     Returns:
         List of dictionaries with plot_id and filename
     """
-    # Transform coordinates if not already in EPSG:4326
-    if source_srid != 4326:
-        transformer = Transformer.from_crs(f"EPSG:{source_srid}", "EPSG:4326", always_xy=True)
+    # Transform coordinates if not already in EPSG:3857
+    if source_srid != 3857:
+        transformer = Transformer.from_crs(f"EPSG:{source_srid}", "EPSG:3857", always_xy=True)
         transformed_coords = [transformer.transform(x, y) for x, y in polygon_coords]
     else:
         transformed_coords = polygon_coords
 
     # Use the existing function with transformed coordinates
-    return await get_plots_within_polygon(db, transformed_coords, srid=4326)
+    return await get_plots_within_polygon(db, transformed_coords, srid=3857)
 
 
 async def get_plots_intersecting_polygon_any_srid(
@@ -237,7 +237,7 @@ async def get_plots_intersecting_polygon_any_srid(
 ):
     """
     Get plots intersecting a polygon, with automatic coordinate transformation.
-    Transforms input coordinates from source_srid to EPSG:4326 for querying.
+    Transforms input coordinates from source_srid to EPSG:3857 for querying.
 
     Args:
         db: Async database session
@@ -248,12 +248,12 @@ async def get_plots_intersecting_polygon_any_srid(
     Returns:
         List of dictionaries with plot_id and filename
     """
-    # Transform coordinates if not already in EPSG:4326
-    if source_srid != 4326:
-        transformer = Transformer.from_crs(f"EPSG:{source_srid}", "EPSG:4326", always_xy=True)
+    # Transform coordinates if not already in EPSG:3857
+    if source_srid != 3857:
+        transformer = Transformer.from_crs(f"EPSG:{source_srid}", "EPSG:3857", always_xy=True)
         transformed_coords = [transformer.transform(x, y) for x, y in polygon_coords]
     else:
         transformed_coords = polygon_coords
 
     # Use the existing function with transformed coordinates
-    return await get_plots_intersecting_polygon(db, transformed_coords, srid=4326)
+    return await get_plots_intersecting_polygon(db, transformed_coords, srid=3857)
